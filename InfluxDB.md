@@ -21,3 +21,12 @@ Connected to http://localhost:8086 version 1.7.7
 InfluxDB shell version: 1.7.7
 >
 ```
+### DB 및 measurement
+```
+# show databases (데이터베이스 조회)
+> show databases
+name: databases
+name
+----
+_internal
+```
