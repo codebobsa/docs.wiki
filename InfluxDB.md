@@ -28,7 +28,6 @@ InfluxDB shell version: 1.7.7
 ### InfluxDB CLI 종료
 quit 또는 exit를 입력한다
 
-<br/>
 ## DB 및 measurement
 ### DB 및 measurement
 show databases (데이터베이스 조회)
