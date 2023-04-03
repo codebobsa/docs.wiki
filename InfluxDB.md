@@ -1,4 +1,4 @@
-## 설치 및 실행
+> 설치 및 실행
 ### InfluxDB 다운로드
 ```bash
 wget https://dl.influxdata.com/influxdb/release/influxdb-1.7.7.x86_64.rpm
