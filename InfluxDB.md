@@ -5,10 +5,13 @@
 `sudo yum localinstall influxdb-1.7.7.x86_64.rpm`
 
 ### InfluxDB 실행
-`sudo systemctl start influxdb`
+```bash
+# 실행
+sudo systemctl start influxdb
 
-### 실행확인
-`systemctl status influxdb`
+# 확인
+systemctl status influxdb
+```
 
 ### InfluxDB CLI
 influx를 입력한다
