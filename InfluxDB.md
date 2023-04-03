@@ -11,6 +11,7 @@
 `systemctl status influxdb`
 
 ### InfluxDB CLI
+influx를 입력한다
 ```bash
 $ influx
 Connected to http://localhost:8086 version 1.7.7
