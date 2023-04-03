@@ -22,11 +22,35 @@ InfluxDB shell version: 1.7.7
 >
 ```
 ### DB 및 measurement
+show databases (데이터베이스 조회)
 ```
-# show databases (데이터베이스 조회)
 > show databases
 name: databases
 name
 ----
 _internal
+```
+use dbname (데이터베이스 선택)
+```
+> use _internal
+Using database _internal
+```
+show measurements (measurement 조회)
+```
+> show measurements
+name: measurements
+name
+----
+cq
+database
+httpd
+queryExecutor
+runtime
+shard
+subscriber
+tsm1_cache
+tsm1_engine
+tsm1_filestore
+tsm1_wal
+write
 ```
