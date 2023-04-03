@@ -1,13 +1,12 @@
-# InfluxDB 다운로드
+### InfluxDB 다운로드
 `wget https://dl.influxdata.com/influxdb/release/influxdb-1.7.7.x86_64.rpm`
 
-# InfluxDB 설치
+### InfluxDB 설치
 `sudo yum localinstall influxdb-1.7.7.x86_64.rpm`
 
-# InfluxDB 실행
-`sudo systemctl start influxdb
+### InfluxDB 실행
+`sudo systemctl start influxdb`
 
-# 실행확인
-systemctl status influxdb
-`
+### 실행확인
+`systemctl status influxdb`
 
