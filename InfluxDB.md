@@ -60,7 +60,7 @@ tsm1_wal
 write
 ```
 ### db 생성
-create databases 'db명'
+create database 'db명'
 ```
-create databases test
+create database test
 ```
