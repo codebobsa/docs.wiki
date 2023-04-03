@@ -15,6 +15,7 @@ sudo systemctl start influxdb
 # 확인
 systemctl status influxdb
 ```
+
 <br/>
 ## 커맨드라인 시작과 종료
 ### InfluxDB CLI 시작
