@@ -1,8 +1,12 @@
 ### InfluxDB 다운로드
-`wget https://dl.influxdata.com/influxdb/release/influxdb-1.7.7.x86_64.rpm`
+```bash
+wget https://dl.influxdata.com/influxdb/release/influxdb-1.7.7.x86_64.rpm
+```
 
 ### InfluxDB 설치
-`sudo yum localinstall influxdb-1.7.7.x86_64.rpm`
+```bash
+sudo yum localinstall influxdb-1.7.7.x86_64.rpm
+```
 
 ### InfluxDB 실행
 ```bash
@@ -23,7 +27,7 @@ InfluxDB shell version: 1.7.7
 ```
 ### DB 및 measurement
 show databases (데이터베이스 조회)
-```
+```sql
 > show databases
 name: databases
 name
@@ -31,12 +35,12 @@ name
 _internal
 ```
 use dbname (데이터베이스 선택)
-```
+```sql
 > use _internal
 Using database _internal
 ```
 show measurements (measurement 조회)
-```
+```sql
 > show measurements
 name: measurements
 name
