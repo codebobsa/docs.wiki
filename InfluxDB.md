@@ -24,8 +24,8 @@ InfluxDB shell version: 1.7.7
 ```
 ### InfluxDB CLI 종료
 quit 또는 exit를 입력한다
-### DB 및 measurement
-show databases (데이터베이스 조회)
+### 데이터베이스 조회
+show databases
 ```sql
 > show databases
 name: databases
@@ -33,12 +33,14 @@ name
 ----
 _internal
 ```
-use dbname (데이터베이스 선택)
+### 데이터베이스 선택
+use dbname
 ```sql
 > use _internal
 Using database _internal
 ```
-show measurements (measurement 조회)
+### measurement 조회
+show measurements 
 ```sql
 > show measurements
 name: measurements
@@ -56,4 +58,9 @@ tsm1_engine
 tsm1_filestore
 tsm1_wal
 write
+```
+### db 생성
+create databases 'db명'
+```
+create databases test
 ```
