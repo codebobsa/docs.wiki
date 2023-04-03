@@ -11,9 +11,9 @@
 `systemctl status influxdb`
 
 ### InfluxDB CLI
-`// 실행`
-`$ influx`
-`Connected to http://localhost:8086 version 1.7.7`
-`InfluxDB shell version: 1.7.7`
-`// 종료`
-`> exit`
+`// 실행
+$ influx
+Connected to http://localhost:8086 version 1.7.7
+InfluxDB shell version: 1.7.7
+// 종료
+> exit`
